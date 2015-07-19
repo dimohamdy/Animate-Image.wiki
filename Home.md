@@ -16,3 +16,6 @@ in Folder you will found Images that can you it to make gray to color animation
 
 Then You can [iOS Images Slider]( https://github.com/dimohamdy/ImagesSlider) to make animated
 view used as loading view
+
+
+![animate](https://raw.githubusercontent.com/dimohamdy/Animate-Image/master/Facebook.gif)
